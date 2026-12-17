@@ -1,0 +1,12 @@
+{
+  "base": {
+    "mean_pairwise_clip_dist": 0.0768,
+    "mean_pairwise_pixel_rms": 68.49,
+    "n_pairs": 60
+  },
+  "grpo_r1": {
+    "mean_pairwise_clip_dist": 0.0742,
+    "mean_pairwise_pixel_rms": 71.77,
+    "n_pairs": 60
+  }
+}

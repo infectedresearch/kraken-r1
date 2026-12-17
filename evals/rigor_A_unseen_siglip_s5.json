@@ -1,0 +1,25 @@
+{
+  "scorer": "google/siglip-so400m-patch14-384",
+  "base": 18.719,
+  "spatial_v1": 18.729,
+  "grpo_r1": 18.58,
+  "editremove_ep2": 18.791,
+  "editremove_vs_base": {
+    "delta": 0.071,
+    "w": 19,
+    "l": 21,
+    "p": 0.874629
+  },
+  "editremove_vs_spatial_v1": {
+    "delta": 0.062,
+    "w": 21,
+    "l": 19,
+    "p": 0.874629
+  },
+  "editremove_vs_grpo_r1": {
+    "delta": 0.211,
+    "w": 23,
+    "l": 17,
+    "p": 0.429591
+  }
+}
