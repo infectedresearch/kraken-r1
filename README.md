@@ -3,6 +3,7 @@
 **Built with Qwen.** Rank-32 post-training LoRA for [`Qwen/Qwen-Image-2.1`](https://huggingface.co/Qwen/Qwen-Image-2.1), trained at home on a **single consumer 24 GB GPU** with **zero human labels** and **0 extra inference steps**.
 
 [![HuggingFace Model](https://img.shields.io/badge/HuggingFace-Fracklabs%2FKraken--R1-ffcc4d?style=flat-square)](https://huggingface.co/Fracklabs/Kraken-R1)
+[![Civitai Model](https://img.shields.io/badge/Civitai-Kraken_R1-3b82f6?style=flat-square)](https://civitai.com/models/3086016/kraken-r1-self-play-rl-and-counterfactual-edit-lora-qwen-image-21)
 [![Live Evaluation Report](https://img.shields.io/badge/Eval_Report-fracklabs.ai%2Fevals-4ade80?style=flat-square)](https://fracklabs.ai/evals/)
 [![Weights License](https://img.shields.io/badge/Weights_License-Qwen_Research_(Non--Commercial)-blue?style=flat-square)](WEIGHTS_LICENSE)
 [![Code License](https://img.shields.io/badge/Code_License-MIT-lightgrey?style=flat-square)](LICENSE)
