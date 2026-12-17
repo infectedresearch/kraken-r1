@@ -2,6 +2,7 @@
 
 **Built with Qwen.** Rank-32 post-training LoRA for [`Qwen/Qwen-Image-2.1`](https://huggingface.co/Qwen/Qwen-Image-2.1), trained at home on a **single consumer 24 GB GPU** with **zero human labels** and **0 extra inference steps**.
 
+[![HuggingFace Model](https://img.shields.io/badge/HuggingFace-Fracklabs%2FKraken--R1-ffcc4d?style=flat-square)](https://huggingface.co/Fracklabs/Kraken-R1)
 [![Live Evaluation Report](https://img.shields.io/badge/Eval_Report-fracklabs.ai%2Fevals-4ade80?style=flat-square)](https://fracklabs.ai/evals/)
 [![Weights License](https://img.shields.io/badge/Weights_License-Qwen_Research_(Non--Commercial)-blue?style=flat-square)](WEIGHTS_LICENSE)
 [![Code License](https://img.shields.io/badge/Code_License-MIT-lightgrey?style=flat-square)](LICENSE)
@@ -84,9 +85,9 @@ pipe.load_lora_weights(
     weight_name="chatrlabs-omni-turbo-8step-fp32.safetensors",
     adapter_name="turbo",
 )
-# Load Kraken R1 (replace <HF_REPO> with the HuggingFace repo ID once live)
+# Load Kraken R1 (replace Fracklabs/Kraken-R1 with the HuggingFace repo ID once live)
 pipe.load_lora_weights(
-    "<HF_REPO>",
+    "Fracklabs/Kraken-R1",
     weight_name="pytorch_lora_weights.safetensors",
     adapter_name="kraken_r1",
 )
@@ -105,7 +106,7 @@ image.save("kraken_r1_out.png")
 
 ### 2. Full 28-Step Base Mode (No Turbo LoRA)
 ```python
-pipe.load_lora_weights("<HF_REPO>", weight_name="pytorch_lora_weights.safetensors")
+pipe.load_lora_weights("Fracklabs/Kraken-R1", weight_name="pytorch_lora_weights.safetensors")
 image = pipe(
     prompt="a cinematic wide shot of a neon-lit rain-soaked Tokyo alley at dusk",
     negative_prompt=" ",
