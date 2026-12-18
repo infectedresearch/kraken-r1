@@ -122,7 +122,9 @@ image = pipe(
 
 ---
 
-## Honest Limitations
+## Honest Limitations & Provenance
+- **Training Checkpoint Provenance:** Kraken R1 v1.0 was trained on the NF4-quantized community checkpoint (`chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized`) using official `Qwen/Qwen-Image-2.1` text encoder & VAE; future Kraken R2 releases will train directly on official `Qwen/Qwen-Image-2.1` / `Qwen-Image-2.1-Turbo` weights.
+- **4-Blade Preservation Audit (Niche Axes):** Follow-up auditing confirmed English typography (`+1.61` SigLIP) and 2-ref compositing (`+1.00` SigLIP-Txt) *improved* and Chinese typography held flat (`-0.24`), while **native RGBA alpha transparency** regressed to opaque (`18.3% → 0.0%` transparent background) because all v1.0 training pairs were opaque RGB-to-RGBA (`alpha=255`). Workaround: set LoRA scale to `0.0` for transparent cutouts (fixed in R2 via native RGBA replay).
 - **Directional `position` (`12.0%`):** Improved from `9.0%` (Base) and `8.0%` (Stage 2), but single-pass 8-step spatial layout reasoning remains an open frontier.
 - **`color_attr` trade-off:** Slight non-significant dip vs Stage 2 (`44.0% → 38.0%`, `p = 0.109`; flat vs Base `39.0%`, `p = 1.0`) in exchange for peak aesthetics (`30.76` HPSv2.1), zero CLIP trade-off (`+0.05`), and `+0.63` GEdit-60 editing.
 - **License:** Weights are a derivative of `Qwen/Qwen-Image-2.1` and are strictly **non-commercial (research & evaluation only)** under the [Qwen RESEARCH LICENSE AGREEMENT](WEIGHTS_LICENSE).
